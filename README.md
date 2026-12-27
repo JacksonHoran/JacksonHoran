@@ -1,4 +1,6 @@
-# 🌯 ⛳️ 🧗‍♂️ 🍺 ⛷️ 🚵‍♂️ ☕️ 🐶 🏔️ ⚾️ 🎧 🇮🇪 🇺🇸
+<a href="https://www.jacksonhoran.dev">
+  <img src="planet.gif" width="100%" alt="Jackson Horan, Software Developer and CS Student at Loyola Chicago, above a small cartoon planet that turns slowly" />
+</a>
 
 <!--
 **JacksonHoran/JacksonHoran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
